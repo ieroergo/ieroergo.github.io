@@ -11,12 +11,12 @@ Official GitHub Pages site for **Iero Ergo** (*Sacred Work* · ἱερόν ἔρ
 All four candidate developer icons and both header banners are included in `assets/`:
 
 - **Icons:**
-  - `assets/icon-liturgical-cross.png` *(currently active as `assets/icon.png`)*
-  - `assets/icon-ie-monogram.png`
+  - `assets/icon-liturgical-cross.png`
+  - `assets/icon-ie-monogram.png` *(currently active as `assets/icon.png`)*
   - `assets/icon-sanctuary-arch.png`
   - `assets/icon-rose-medallion.png`
 - **Headers:**
-  - `assets/header-illuminated-arch.jpg` *(currently active as `assets/header.jpg`)*
-  - `assets/header-sacred-radiance.jpg`
+  - `assets/header-illuminated-arch.jpg`
+  - `assets/header-sacred-radiance.jpg` *(currently active as `assets/header.jpg`)*
 
 To switch the active icon or header on the site, copy your chosen file over `assets/icon.png` or `assets/header.jpg` and push to `main`.
