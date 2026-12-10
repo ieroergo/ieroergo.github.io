@@ -1,6 +1,6 @@
 # Iero Ergo — Official Developer Website
 
-Official GitHub Pages site for **Iero Ergo** (*Sacred Work* · ἱερόν ἔργον): quiet, ad-free Catholic and liturgical apps for individuals and families.
+Official GitHub Pages site for **Iero Ergo** (*Sacred Work* · ἱερόν ἔργον): quiet, ad-free tools, games, and spiritual apps for individuals and families.
 
 - **Developer Website:** https://ieroergo.github.io
 - **Privacy Policy:** https://ieroergo.github.io/privacy/
@@ -12,11 +12,11 @@ All four candidate developer icons and both header banners are included in `asse
 
 - **Icons:**
   - `assets/icon-liturgical-cross.png`
-  - `assets/icon-ie-monogram.png` *(currently active as `assets/icon.png`)*
+  - `assets/icon-ie-monogram.png` *(currently referenced directly by `index.html` and `privacy/index.html`)*
   - `assets/icon-sanctuary-arch.png`
   - `assets/icon-rose-medallion.png`
 - **Headers:**
   - `assets/header-illuminated-arch.jpg`
-  - `assets/header-sacred-radiance.jpg` *(currently active as `assets/header.jpg`)*
+  - `assets/header-sacred-radiance.jpg` *(currently referenced directly by `index.html` and `styles.css`)*
 
-To switch the active icon or header on the site, copy your chosen file over `assets/icon.png` or `assets/header.jpg` and push to `main`.
+To switch the active icon or header on the site, update the image path in `index.html`, `privacy/index.html`, and `styles.css` (and optionally `assets/icon.png` / `assets/header.jpg`) and push to `main`.
